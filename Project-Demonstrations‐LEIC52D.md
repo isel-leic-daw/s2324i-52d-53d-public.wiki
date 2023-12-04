@@ -35,4 +35,4 @@ The presentations will be done in the classroom.
 - 10:40-11:00 - available, edit with group number.
 - 11:20-11:40 - available, edit with group number.
 - 11:40-12:00 - available, edit with group number.
-- 12:00-12:20 - available, edit with group number.
+- 12:00-12:20 - G12.
