@@ -19,7 +19,7 @@ The presentations will be done in the classroom.
 - 09:30-11:20 - reserved for lesson 
 - 11:20-11:40 - available, edit with group number.
 - 11:40-12:00 - available, edit with group number.
-- 12:00-12:20 - available, edit with group number.
+- 12:00-12:20 - G03
 
 ### Friday, 2023-12-15
 
