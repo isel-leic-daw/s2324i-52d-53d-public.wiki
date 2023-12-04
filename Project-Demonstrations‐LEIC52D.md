@@ -33,6 +33,6 @@ The presentations will be done in the classroom.
 - 10:00-10:20 - available, edit with group number.
 - 10:20-10:40 - available, edit with group number.
 - 10:40-11:00 - G05.
-- 11:20-11:40 - G11
-- 11:40-12:00 - G09.
+- 11:20-11:40 - G11.
+- 11:40-12:00 - G09
 - 12:00-12:20 - G12.
