@@ -24,7 +24,7 @@ The presentations will be done in the classroom.
 ### Friday, 2023-12-15
 
 - 9:40-10:00 - available, edit with group number.
-- 10:00-10:20 - available, edit with group number.
+- 10:00-10:20 - G08
 - 10:20-10:40 - G05_2
 
 ### Monday, 2023-12-20 
