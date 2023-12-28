@@ -6,4 +6,4 @@
 ## Friday, 2024-01-05
 
 - 10:00-11:00 - available, edit with group and student numbers.
-- 11:00-12:00 - available, edit with group and student numbers.
+- 11:00-12:00 - G08, 48249, 49510, 49521.
