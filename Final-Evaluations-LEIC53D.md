@@ -1,7 +1,7 @@
 ## Thursday, 2024-01-04
 
 - 12:00-13:00 - available, edit with group and student numbers.
-- 13:00-14:00 - available, edit with group and student numbers.
+- 13:00-14:00 - G03, 48318, 48926, 49478.
 
 ## Friday, 2024-01-05
 
