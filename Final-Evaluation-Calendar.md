@@ -25,7 +25,7 @@
 ### Tuesday, 2023-01-23 
 
 - 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
-- 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
+- 10:00-11:00 - G08-47274-48275-48905-LEIC52D.
 - 11:00-12:00 - G09-47179-48264-48292-LEIC53D.
 - 13:00-14:00 - G05-49436,49476-LEIC52D
 - 14:00-15:00 - G10-49450,49494, 49489-LEIC52D.
