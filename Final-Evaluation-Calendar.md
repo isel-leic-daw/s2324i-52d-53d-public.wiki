@@ -17,7 +17,7 @@
 
 ### Monday, 2023-01-22 
 
-- 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
+- 09:00-10:00 - G09, 48259, 48269, 46080, LEIC52D
 - 10:00-11:00 - G11, 49487, 49508, 48337, LEIC52D
 - 11:00-12:00 - G12, 48090, 48863, LEIC52D.
 - 12:00-13:00 - G02, 46631, 47671, 47673, LEIC53D
