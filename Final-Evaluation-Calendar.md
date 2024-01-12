@@ -20,7 +20,7 @@
 - 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
 - 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
 - 11:00-12:00 - available, edit with group, student numbers and class(LEICxxD).
-- 12:00-13:00 - available, edit with group, student numbers and class(LEICxxD).
+- 12:00-13:00 - G02, 46631, 47671, 47673, LEIC53D
 
 ### Tuesday, 2023-01-23 
 
