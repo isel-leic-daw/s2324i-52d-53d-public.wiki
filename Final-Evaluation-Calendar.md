@@ -6,7 +6,7 @@
 - 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
 - 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
 - 11:00-12:00 - available, edit with group, student numbers and class(LEICxxD).
-- 13:00-14:00 - 49510, 49521, 48249 53D.
+- 13:00-14:00 - 49510, 49521, 48249 53D G08.
 
 ### Friday, 2023-01-19 
 
