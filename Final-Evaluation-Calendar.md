@@ -12,7 +12,7 @@
 
 - 09:00-10:00 - G01, 49456, 49451, 49502, LEIC53D.
 - 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
-- 11:00-12:00 - available, edit with group, student numbers and class(LEICxxD).
+- 11:00-12:00 - G12_2, 48338, 48252, 48180(LEIC52D).
 - 13:00-14:00 - 47224, 48459, 46052(LEIC53D).
 
 ### Monday, 2023-01-22 
