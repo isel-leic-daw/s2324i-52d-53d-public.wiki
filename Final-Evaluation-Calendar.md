@@ -24,18 +24,18 @@
 
 ### Wednesday, 2023-01-24
 
-- 09:00-10:00 - 
-- 10:00-11:00 - 
+- 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
+- 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
 
 ### Thursday, 2023-01-25 
 
-- 09:00-10:00 - 
-- 10:00-11:00 - 
-- 11:00-12:00 - 
+- 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
+- 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
+- 11:00-12:00 - available, edit with group, student numbers and class(LEICxxD).
 
 ### Friday, 2023-01-26 
 
-- 09:00-10:00 - 
-- 10:00-11:00 - 
-- 11:00-12:00 - 
+- 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
+- 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
+- 11:00-12:00 - available, edit with group, student numbers and class(LEICxxD).
 
