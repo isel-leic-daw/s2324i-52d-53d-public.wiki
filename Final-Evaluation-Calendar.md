@@ -37,5 +37,5 @@
 
 - 09:00-10:00 - available, edit with group, student numbers and class(LEICxxD).
 - 10:00-11:00 - available, edit with group, student numbers and class(LEICxxD).
-- 11:00-12:00 - available, edit with group, student numbers and class(LEICxxD).
+- 11:00-12:00 - G05- 49476, 49436, 49988(LEIC52D)
 
